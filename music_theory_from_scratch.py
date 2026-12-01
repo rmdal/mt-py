@@ -52,7 +52,7 @@
 #
 # Where possible, we'll first build an idea from scratch with plain Python (and some math) so you can see how it works, then show what PyTheory can do for you.
 #
-# This notebook was generated with substantial AI assistance and reviewed by someone without formal training in music theory. If you spot any errors, please let me know.
+# **Note:** I put this notebook together with heavy AI assistance while learning music theory myself. If anything looks off or confusing, I'd love to hear about it.
 
 # %% [markdown]
 # ## Setup
@@ -70,7 +70,7 @@ REQUIRED = {"pytheory": "pytheory", "numpy": "numpy", "matplotlib": "matplotlib"
 missing = [pkg for module, pkg in REQUIRED.items() if importlib.util.find_spec(module) is None]
 if missing:
     print("Installing:", ", ".join(missing))
-    # subprocess.check_call([sys.executable, "-m", "pip", "install", "-q", *missing])
+    subprocess.check_call([sys.executable, "-m", "pip", "install", "-q", *missing])
 else:
     print("All dependencies are already installed.")
 
