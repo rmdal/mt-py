@@ -11,4 +11,4 @@ wheels/
 
 # Jupyter Notebook
 *.ipynb
-
+!pub/*.ipynb
